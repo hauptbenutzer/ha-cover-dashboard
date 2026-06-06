@@ -1,0 +1,5 @@
+# Screenshot tooling deps (regenerated via `npm install`)
+node_modules/
+
+# Generated preview screenshots (regenerated via `node shot.js`)
+shot-*.png
